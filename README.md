@@ -2,6 +2,10 @@
 
 A small React app that searches through a local list of articles (no backend). As you type, it filters by title or content and highlights the matched keyword in the results.
 
+## Live Demo
+
+https://react-article-search.vercel.app/
+
 ## Features
 
 - Live, case-insensitive search
